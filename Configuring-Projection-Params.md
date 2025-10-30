@@ -1,0 +1,1 @@
+Get some Text Editor and open `/home/<youruser>/projection-config.json`
